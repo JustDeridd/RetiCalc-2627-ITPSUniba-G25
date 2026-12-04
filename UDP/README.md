@@ -1,0 +1,1 @@
+Consegna UDP, Sistema operativo utilizzato: Windows 11
